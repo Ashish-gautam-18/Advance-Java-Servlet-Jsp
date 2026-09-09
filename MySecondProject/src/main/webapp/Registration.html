@@ -1,0 +1,77 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title> Registration <form action=""></form></title>
+    <link rel="stylesheet" href="Regstyle.css" type="text/css">
+</head>
+<body>
+   
+    
+    <div class="main">
+        <div class="reg">
+            <h2> Register Here</h2>
+            <form id ="reg">
+              
+                <label> Email :</label>
+                <br>
+                <input type="email" name="Email" id="name" placeholder="Enter Valid Email">
+                <br><br>
+
+                <label>User Name :</label>
+                <br>
+                <input type="text" name=" User Name" id="name" placeholder="Enter Your Name">
+                <br><br>
+
+                <label>Password :</label>
+                <br>
+                <input type="password" name="Password" id="name" placeholder="Enter Password">
+                <br><br>
+
+                <label>Gender :</label>
+                <br>
+                  &nbsp; &nbsp; &nbsp;
+                  <input type="radio" name="gender" id="Male">
+                  &nbsp;
+                  <span id ="male">Male</span>
+                  &nbsp; &nbsp; &nbsp;
+                  <input type="radio" name="gender" id="female">
+                  &nbsp;
+                  <span id ="female">Female</span>
+                   <br><br>
+                  <label>Qualification:</label><br>
+                  &nbsp; &nbsp; &nbsp;
+                  <input type="checkbox" name="qualification" value="BSC">
+						<label>BSC</label> <input type="checkbox" name="qualification"
+						value="BCA"> <label>BCA</label> <input type="checkbox"
+						name="qualification" value="B.tech"> <label>B.tech</label>
+						<input type="checkbox" name="qualification" value="B.A"> <label>B.A</label>
+                        <br><br>
+                       
+                        <label>Technologies:</label>
+                        <select name="technologies"size="2" multiple>
+                           <option value="C">java</option>
+                           <option value="C++">C++</option>
+                           <option value="python">python</option>
+                           <option value="java">C</option>
+
+                    </select>
+                    
+                        <br><br>
+                      
+                     <label>Address:</label>
+                     <br>
+                     &nbsp; &nbsp; &nbsp;
+                         <textarea name="address"></textarea>
+                     <br><br>
+                         
+                           <a href="Login.html"><input type="Home" value="Home" name="home" id="home"></a>
+                           &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                           <input type="submit" value="Submit" name="submit" id="submit">
+                           <br><br>
+                         </form> 
+                          <form method="post" action="./RegistrationServlet"></form> 
+             </div>
+       </div>
+</body>
+</html>
